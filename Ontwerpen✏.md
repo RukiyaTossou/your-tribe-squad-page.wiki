@@ -1,5 +1,21 @@
 # Ontwerpen
 
+
+We hebben een repoisitory op github gemaakt, waardoor wij met de groep gezamelijk aan onze squad-page kunnen werken. 
+
+Dit is een ons plan voor vandaag 
+Taken:
+- plan van aanpak maken 
+- Achtergrond strand zoeken.
+- Achtergrond water zoeken. 
+- Afbeelding van elk visitekaartje(die er op dit moment zijn).
+- Url van visitekaartje bij de bijbehorende afbeelding
+
+Ook zijn we op het idee gekomen om bij ons strand audio te gebruiken. 
+###
+![image](https://github.com/RukiyaTossou/your-tribe-squad-page/assets/114156045/fc41dc2b-c445-4887-92ab-4ee66ced4ec5)
+
+
 ### Breakdown schets 
 ![Afbeelding van WhatsApp op 2023-09-11 om 12 20 46](https://github.com/RukiyaTossou/your-tribe-squad-page/assets/114156045/a091815b-30f3-4f41-8303-901cac1347bb)
 Ons idee is on een squad-page te maken dat een strand is. 
