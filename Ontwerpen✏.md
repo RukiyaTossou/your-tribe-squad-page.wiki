@@ -1,7 +1,7 @@
 # Ontwerpen
 
 
-### mobile schets
+### Mobile schets
 ![image](https://github.com/RukiyaTossou/your-tribe-squad-page/assets/114156045/5b4d43b8-1eec-450f-8942-1e32ba630382)
 Voor de mobile versie hebben we één kolom. Boven aan het scherm hebben we een aantal belangrijke knoppen.
 Doordat we één kolom hebben, wordt er éénafbeelding van een persoon in de groep op het strand weergegeven. Met de knoppen naast de afbeelding kan de gebruiker doorklikken naar de volgende persoon. 
