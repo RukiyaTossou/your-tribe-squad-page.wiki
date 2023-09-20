@@ -1,7 +1,7 @@
 # Ontwerpen
 
 
-We hebben een repoisitory op github gemaakt, waardoor wij met de groep gezamelijk aan onze squad-page kunnen werken. 
+We hebben een repository op github gemaakt, waardoor wij met de groep gezamelijk aan onze squad-page kunnen werken. 
 
 Dit is een ons plan voor vandaag 
 Taken:
