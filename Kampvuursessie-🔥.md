@@ -21,8 +21,6 @@ Mohammed: ik ben tevreden met de feedback die Yassir en Kaan gaven en ze hielpen
 Kaan: ik ben blij dat Yassir zich netjes afmeldde wanneer hij ziek was en altijd zijn best deed om alsnog te helpen. Ik ben erg tevreden met Mohammed want het eindresultaat is grotendeels aan hem te danken.
 
 
-
-
 Rukiya:
 
 Samenwerking: De samenwerking ging uiteindelijk goed. In de eerste paar dagen ging het communiceren nog niet erg goed, dat kwam vooral omdat we nog niet een taken verdeling hadden.   
