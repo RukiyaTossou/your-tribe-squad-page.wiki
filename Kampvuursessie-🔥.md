@@ -23,4 +23,4 @@ Kaan: ik ben blij dat Yassir zich netjes afmeldde wanneer hij ziek was en altijd
 
 Rukiya:
 
-Samenwerking: De samenwerking ging uiteindelijk goed. In de eerste paar dagen ging het communiceren nog niet erg goed, dat kwam vooral omdat we nog niet een taken verdeling hadden. Verder vind ik het goed dat Kaan altijd met nieuwe ideeën kwam en dat Yassir zijn meningen goed kon delen met de groep. Mohammed heeft veel kennis en kon dus snel door werken, waardoor hij anderen kon helpen als iets niet lukte.
+Samenwerking: De samenwerking ging uiteindelijk goed. In de eerste paar dagen ging het communiceren nog niet erg goed, dat kwam vooral omdat we nog niet een taken verdeling hadden. Verder vind ik het goed dat Kaan altijd met nieuwe ideeën kwam en dat Yassir zijn meningen goed kon delen met de groep. Mohammed heeft veel kennis en kon dus snel door werken, waardoor hij anderen kon helpen als er problemen waren.
